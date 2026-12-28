@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comfort Care Heating &amp; Cooling | Residential &amp; Commercial HVAC — (951) 846-0088</title>
+  <meta name="description" content="Year-round AC installation, heating repair, maintenance & Comfort Care Membership for homes and businesses. Financing available. Call (951) 846-0088." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0e2439;
+      --cool: #0284c7;
+      --warm: #ea580c;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6; padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .preview-ribbon {
+      background: var(--navy); color: #7dd3fc; font-size: 12px; font-weight: 700;
+      text-align: center; padding: 8px 16px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--navy); }
+    .mark {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--cool), var(--warm));
+      color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-warm { background: var(--warm); color: #fff; }
+    .btn-cool { background: var(--cool); color: #fff; }
+    .btn-white { background: #fff; color: var(--navy); }
+
+    .hero {
+      background: linear-gradient(135deg, #0b1e30 0%, #10324e 60%, #154366 100%);
+      color: #fff; padding: 62px 0 56px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .pill {
+      display: inline-flex; padding: 6px 12px; border-radius: 999px;
+      background: rgba(2,132,199,0.22); border: 1px solid rgba(125,211,252,0.4);
+      color: #bae6fd; font-size: 12px; font-weight: 700; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; }
+    .hero p { color: #cbd5e1; font-size: 16px; margin-bottom: 24px; max-width: 550px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .badges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .b-card { background: rgba(255,255,255,0.08); border-radius: 10px; padding: 12px; font-size: 12.5px; }
+    .b-card strong { display: block; font-size: 14px; color: #fff; margin-bottom: 2px; }
+
+    .form-card { background: #fff; color: var(--ink); border-radius: 18px; padding: 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.28); }
+    .form-card h2 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .form-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid #cbd5e1; border-radius: 9px; padding: 10px 12px; font: inherit; font-size: 14px;
+    }
+    .ok-msg {
+      display: none; margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; font-size: 13px;
+    }
+
+    section { padding: 60px 0; }
+    .sec-head { margin-bottom: 30px; }
+    .kicker { color: var(--cool); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); color: var(--navy); font-weight: 800; margin: 4px 0 8px; }
+    .sec-head p { color: var(--muted); max-width: 620px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .card h3 { font-size: 17px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    .member-box {
+      background: linear-gradient(135deg, var(--navy), #153e63); color: #fff;
+      border-radius: 20px; padding: 32px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: center;
+    }
+    .perks-list { list-style: none; display: grid; gap: 10px; }
+    .perks-list li { display: flex; gap: 10px; font-size: 14px; color: #e2e8f0; }
+    .perks-list li b { color: #38bdf8; }
+
+    footer { background: var(--navy); color: #94a3b8; padding: 32px 0; font-size: 13px; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--navy); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .member-box, .badges { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">Redesign Concept Prepared for Comfort Care Heating &amp; Cooling — (951) 846-0088</div>
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand"><span class="mark">CC</span><span>Comfort Care Heating &amp; Cooling</span></a>
+      <nav class="nav-links">
+        <a href="#services">HVAC Services</a>
+        <a href="#membership">Care Membership</a>
+        <a href="#quote">Free Quote</a>
+      </nav>
+      <a href="tel:9518460088" class="btn btn-warm">Call (951) 846-0088</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Residential &amp; Commercial HVAC · Affordable Financing Available</div>
+          <h1>Stay Cool All Summer. Stay Warm All Winter.</h1>
+          <p>
+            Dependable heating, air conditioning installation, repairs, and preventative maintenance backed by experienced technicians who keep your home or business comfortable year-round.
+          </p>
+          <div class="hero-btns">
+            <a href="tel:9518460088" class="btn btn-warm">Call (951) 846-0088</a>
+            <a href="#membership" class="btn btn-white">Explore Care Membership</a>
+          </div>
+          <div class="badges">
+            <div class="b-card"><strong>AC &amp; Heating</strong><span>Repair &amp; new installs</span></div>
+            <div class="b-card"><strong>Financing</strong><span>Affordable options</span></div>
+            <div class="b-card"><strong>Care Plan</strong><span>$0 dispatch fees</span></div>
+          </div>
+        </div>
+
+        <div class="form-card" id="quote">
+          <h2>Schedule HVAC Service or Free Quote</h2>
+          <p>Fast residential &amp; commercial scheduling across the 951 area.</p>
+          <form id="ccForm">
+            <div class="field">
+              <label for="hSvc">How Can We Help?</label>
+              <select id="hSvc">
+                <option>Heating / Furnace Repair</option>
+                <option>Air Conditioning Repair</option>
+                <option>New AC / HVAC System Installation (Free Quote)</option>
+                <option>Seasonal Maintenance Tune-Up</option>
+                <option>Join Comfort Care Membership</option>
+              </select>
+            </div>
+            <div class="field"><label for="hName">Your Name</label><input id="hName" type="text" placeholder="Full name" required /></div>
+            <div class="field"><label for="hPhone">Phone Number</label><input id="hPhone" type="tel" placeholder="(951) 555-0194" required /></div>
+            <div class="field"><label for="hDesc">Issue or System Details</label><textarea id="hDesc" rows="2" placeholder="e.g. Furnace blowing cool air, need diagnostic visit"></textarea></div>
+            <button type="submit" class="btn btn-cool" style="width:100%;">Request Service / Quote</button>
+            <div class="ok-msg" id="ccStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Year-Round Climate Care</div>
+          <h2>Complete Heating &amp; Cooling Solutions</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h3>AC Installation &amp; Cooling</h3><p>Right-sized air conditioning systems matched to your square footage and budget, with flexible financing options.</p></div>
+          <div class="card"><h3>Heating &amp; Furnace Repair</h3><p>Fast diagnostics and dependable winter heating repairs so your family or workplace never gets left in the cold.</p></div>
+          <div class="card"><h3>Preventative Maintenance</h3><p>Routine tune-ups that cut monthly energy bills, catch worn parts early, and extend system lifespan.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="membership" style="padding-top:10px;">
+      <div class="container">
+        <div class="member-box">
+          <div>
+            <div class="kicker" style="color:#7dd3fc;">Stop Paying Diagnostic Fees</div>
+            <h2 style="font-size:30px;font-weight:800;margin:6px 0 12px;">Comfort Care Membership</h2>
+            <p style="color:#cbd5e1;font-size:15px;margin-bottom:20px;">Keep your HVAC running at peak efficiency year-round while skipping the line during peak heat waves and winter cold snaps.</p>
+            <a href="#quote" class="btn btn-warm">Ask About Membership</a>
+          </div>
+          <ul class="perks-list">
+            <li><b>✓</b> No dispatch or diagnostic fees</li>
+            <li><b>✓</b> Priority service — skip the wait when you need fast repairs</li>
+            <li><b>✓</b> Discounted repairs on parts and labor</li>
+            <li><b>✓</b> Lower monthly energy bills via peak efficiency</li>
+            <li><b>✓</b> Extended equipment life &amp; fewer unexpected breakdowns</li>
+            <li><b>✓</b> Year-round peace of mind for home or business</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>© 2026 Comfort Care Heating &amp; Cooling · (951) 846-0088 · comfortcare.hvac@gmail.com</div>
+      <div>Redesign Preview Concept · Zero GoDaddy Branding</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:9518460088" style="background:var(--warm);color:#fff;">Call (951) 846-0088</a>
+    <a href="#quote" style="background:#fff;color:var(--navy);">Free Quote</a>
+  </div>
+
+  <script>
+    document.getElementById('ccForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const svc = document.getElementById('hSvc').value;
+      const name = document.getElementById('hName').value.trim();
+      const phone = document.getElementById('hPhone').value.trim();
+      const desc = document.getElementById('hDesc').value.trim();
+      const body = encodeURIComponent(`Hi Comfort Care HVAC,\n\nService: ${svc}\nName: ${name}\nPhone: ${phone}\nDetails: ${desc || 'N/A'}`);
+      const el = document.getElementById('ccStatus');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>Request staged!</strong> On your live .com site this forwards straight to <code>comfortcare.hvac@gmail.com</code>. <a href="mailto:comfortcare.hvac@gmail.com?subject=${encodeURIComponent('HVAC Inquiry: ' + svc)}&body=${body}" style="text-decoration:underline;font-weight:700;">Test send via email →</a>`;
+    });
+  </script>
+</body>
+</html>

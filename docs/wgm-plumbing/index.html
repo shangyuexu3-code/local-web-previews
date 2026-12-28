@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WGM Plumbing Pty Ltd | 24/7 Plumber &amp; Gas Fitter — South Hedland &amp; Pilbara, WA</title>
+  <meta name="description" content="24/7 licensed plumbing, gas fitting, backflow testing, hot water systems & Dometic/Thetford servicing in South Hedland & the Pilbara, WA. Call Warren on 0447 592 370." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0b1f3a;
+      --navy-2: #122d52;
+      --orange: #ea580c;
+      --orange-hi: #f97316;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 74px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .preview-ribbon {
+      background: #0f172a;
+      color: #fb923c;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .topbar {
+      background: var(--orange);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 0;
+    }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--navy); }
+    .brand-tag {
+      background: var(--navy); color: #fff; width: 38px; height: 38px; border-radius: 10px;
+      display: grid; place-items: center; font-size: 14px; font-weight: 800;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--navy); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-orange { background: var(--orange); color: #fff; }
+    .btn-orange:hover { background: var(--orange-hi); }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-white { background: #fff; color: var(--navy); }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 65%, #193b68 100%);
+      color: #fff;
+      padding: 60px 0 56px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .badge-24 {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(234, 88, 12, 0.2); border: 1px solid rgba(249, 115, 22, 0.55);
+      color: #fed7aa; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.1; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; }
+    .hero p { color: #cbd5e1; font-size: 16px; margin-bottom: 24px; max-width: 560px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .licenses {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+      padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.16);
+    }
+    .lic { background: rgba(255,255,255,0.08); border-radius: 10px; padding: 10px 12px; }
+    .lic small { display: block; font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 700; }
+    .lic strong { font-size: 14px; color: #fff; }
+
+    .card-form {
+      background: var(--white);
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.3);
+    }
+    .card-form h2 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+    .card-form p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid #cbd5e1; border-radius: 9px; padding: 10px 12px;
+      font: inherit; font-size: 14px; background: #fff;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--orange); }
+    .msg-ok {
+      display: none; margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; font-size: 13px;
+    }
+
+    section { padding: 60px 0; }
+    .sec-head { margin-bottom: 32px; }
+    .sec-head .kicker { color: var(--orange); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); color: var(--navy); font-weight: 800; margin: 4px 0 8px; }
+    .sec-head p { color: var(--muted); max-width: 620px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .svc {
+      background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 22px;
+    }
+    .svc h3 { font-size: 17px; font-weight: 800; color: var(--navy); margin-bottom: 8px; }
+    .svc p { font-size: 14px; color: var(--muted); }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .agent-pill {
+      background: #fff7ed; border: 1px solid #fdba74; color: #9a3412;
+      font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 10px;
+    }
+
+    .about-band {
+      background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .about-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center; }
+
+    footer { background: var(--navy); color: #94a3b8; padding: 32px 0; font-size: 13px; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--navy); border-top: 1px solid rgba(255,255,255,0.12);
+      padding: 10px 14px; gap: 10px;
+    }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .about-grid, .licenses { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">Redesign Concept Prepared for WGM Plumbing Pty Ltd (South Hedland, WA)</div>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>24 Hours a Day, 7 Days a Week · South Hedland &amp; Pilbara, WA</span>
+      <a href="tel:0447592370">Emergency Call Warren: 0447 592 370</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="brand-tag">WGM</span>
+        <span>WGM Plumbing Pty Ltd</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#credentials">Licences</a>
+        <a href="#quote">Request Quote</a>
+      </nav>
+      <a href="tel:0447592370" class="btn btn-orange">Call 0447 592 370</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-24">24/7 Emergency Plumber &amp; Gas Fitter · Pilbara Family Business</div>
+          <h1>Reliable Plumbing &amp; Gas Fitting Across South Hedland &amp; the Pilbara.</h1>
+          <p>
+            Locally owned and operated family business delivering fast, dependable plumbing, gas fitting, hot water, drainage, and filtration services around the clock — at honest competitive rates.
+          </p>
+          <div class="hero-btns">
+            <a href="tel:0447592370" class="btn btn-orange">Call Warren: 0447 592 370</a>
+            <a href="#services" class="btn btn-white">View All Services</a>
+          </div>
+          <div class="licenses" id="credentials">
+            <div class="lic"><small>Plumbing Licence</small><strong>PL 7301</strong></div>
+            <div class="lic"><small>Gas Fitting Licence</small><strong>GF 016412</strong></div>
+            <div class="lic"><small>Backflow Testing</small><strong>Lic No. 3202</strong></div>
+          </div>
+        </div>
+
+        <div class="card-form" id="quote">
+          <h2>Get a Fast Quote</h2>
+          <p>Urgent leak or planned renovation? Send details directly to Warren.</p>
+          <form id="wgmForm">
+            <div class="field">
+              <label for="wService">Service Needed</label>
+              <select id="wService">
+                <option>24/7 Emergency Leak / Blockage</option>
+                <option>Hot Water System Repair / Install</option>
+                <option>Gas Fitting &amp; Compliance</option>
+                <option>Calcium Filtration System</option>
+                <option>Backflow Testing &amp; Installation</option>
+                <option>Bathroom / Kitchen Renovation</option>
+                <option>Dometic / Thetford Servicing</option>
+                <option>Excavation &amp; Drainage</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="wName">Your Name</label>
+              <input id="wName" type="text" placeholder="Full name" required />
+            </div>
+            <div class="field">
+              <label for="wPhone">Mobile Number</label>
+              <input id="wPhone" type="tel" placeholder="04XX XXX XXX" required />
+            </div>
+            <div class="field">
+              <label for="wDesc">Suburb &amp; Job Details</label>
+              <textarea id="wDesc" rows="2" placeholder="e.g. South Hedland — hot water unit leaking, need someone today"></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange" style="width:100%;">Request Callback / Quote</button>
+            <div class="msg-ok" id="wgmStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Full-Service Pilbara Plumbers</div>
+          <h2>Residential, Commercial &amp; Specialist Services</h2>
+          <p>Built for Pilbara conditions — from emergency burst pipes to hard-water calcium filtration and authorised caravan/RV appliance servicing.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="svc">
+            <h3>Hot Water Repair &amp; Installation</h3>
+            <p>Fast diagnostics, repairs, and replacements for electric, gas, and solar hot water systems across South Hedland &amp; Port Hedland.</p>
+          </div>
+          <div class="svc">
+            <h3>Leaks, Blockages &amp; Sewer Pipes</h3>
+            <p>24/7 troubleshooting and clearing for blocked sinks, toilets, baths, burst water lines, and sewer pipes.</p>
+          </div>
+          <div class="svc">
+            <h3>Licensed Gas Fitting (GF 016412)</h3>
+            <p>Safe residential and commercial gas line installations, leak detection, and certified appliance hookups.</p>
+          </div>
+          <div class="svc">
+            <h3>Calcium Water Filtration</h3>
+            <p>Hot and cold calcium filtration systems designed specifically to protect Pilbara plumbing and appliances from scale buildup.</p>
+          </div>
+          <div class="svc">
+            <h3>Backflow Testing (Lic 3202)</h3>
+            <p>Certified backflow prevention installation, annual testing, and compliance reporting for properties and sites.</p>
+          </div>
+          <div class="svc">
+            <h3>Renovations, Excavations &amp; Drainage</h3>
+            <p>Complete bathroom and kitchen plumbing renovations, new water piping, trenching, and stormwater/sewer drainage.</p>
+          </div>
+        </div>
+
+        <div class="tag-row">
+          <span class="agent-pill">✓ Authorised Dometic Service Agent</span>
+          <span class="agent-pill">✓ Authorised Thetford Service Agent</span>
+          <span class="agent-pill">✓ Locally Owned &amp; Operated in South Hedland, WA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-band">
+      <div class="container about-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:14px;">
+            <div class="kicker">Why Locals Call WGM</div>
+            <h2>A Local Family Business You Can Count On — Day or Night</h2>
+          </div>
+          <p style="color:var(--muted);margin-bottom:14px;">
+            WGM Plumbing Pty Ltd operates 24 hours a day, 7 days a week all year round throughout South Hedland and the Pilbara. You deal directly with Warren — honest communication, licensed workmanship, and competitive rates without the runaround.
+          </p>
+          <p style="color:var(--muted);font-size:13px;">
+            <strong>Launch Note:</strong> Ready to go live on your own <code>.com.au</code> or <code>.com</code> domain with your real job photos &amp; Google reviews — completely removing the free Wix banner.
+          </p>
+        </div>
+        <div style="background:var(--navy);color:#fff;border-radius:16px;padding:24px;">
+          <h3 style="font-size:18px;margin-bottom:12px;">Contact Warren Directly</h3>
+          <p style="margin-bottom:8px;"><strong>Phone (24/7):</strong> <a href="tel:0447592370" style="color:#fb923c;font-weight:700;">0447 592 370</a></p>
+          <p style="margin-bottom:8px;"><strong>Email:</strong> <a href="mailto:wgm.plumbing@gmail.com" style="color:#fb923c;">wgm.plumbing@gmail.com</a></p>
+          <p style="margin-bottom:8px;"><strong>Location:</strong> South Hedland, WA 6722</p>
+          <p style="margin-bottom:16px;"><strong>Facebook:</strong> wgmplumbingfacebook</p>
+          <a href="tel:0447592370" class="btn btn-orange" style="width:100%;">Tap to Call Now</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>© 2026 WGM Plumbing Pty Ltd · PL 7301 · GF 016412 · Backflow Lic 3202 · South Hedland, WA</div>
+      <div>Redesign Preview Concept · Zero Wix Branding</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:0447592370" style="background:var(--orange);color:#fff;">Call 0447 592 370</a>
+    <a href="#quote" style="background:#fff;color:var(--navy);">Get a Quote</a>
+  </div>
+
+  <script>
+    document.getElementById('wgmForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const svc = document.getElementById('wService').value;
+      const name = document.getElementById('wName').value.trim();
+      const phone = document.getElementById('wPhone').value.trim();
+      const desc = document.getElementById('wDesc').value.trim();
+      const body = encodeURIComponent(`Hi Warren,\n\nService: ${svc}\nName: ${name}\nPhone: ${phone}\nDetails: ${desc || 'N/A'}`);
+      const el = document.getElementById('wgmStatus');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>Enquiry ready!</strong> On your live domain this emails straight to <code>wgm.plumbing@gmail.com</code>. <a href="mailto:wgm.plumbing@gmail.com?subject=${encodeURIComponent('Plumbing Quote: ' + svc)}&body=${body}" style="text-decoration:underline;font-weight:700;">Test send email →</a>`;
+    });
+  </script>
+</body>
+</html>

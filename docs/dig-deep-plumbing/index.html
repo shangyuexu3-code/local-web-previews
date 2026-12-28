@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dig Deep Plumbing &amp; Service Co. | Master Plumber &amp; Certified Welder — 27+ Years Experience</title>
+  <meta name="description" content="Master plumber & certified welder with 27+ years of hands-on experience. Underground slab & crawl space, hydro jetting, sewer repairs, gas lines & custom welding. Call 706-489-1011." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --steel: #111827;
+      --steel-2: #1f2937;
+      --amber: #d97706;
+      --amber-hi: #f59e0b;
+      --bg: #f9fafb;
+      --white: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6; padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .preview-ribbon {
+      background: #030712; color: #fbbf24; font-size: 12px; font-weight: 700;
+      text-align: center; padding: 8px 16px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--steel); }
+    .mark {
+      width: 38px; height: 38px; border-radius: 10px; background: var(--steel); color: var(--amber-hi);
+      display: grid; place-items: center; font-weight: 800; font-size: 14px;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-amber { background: var(--amber); color: #fff; }
+    .btn-amber:hover { background: var(--amber-hi); }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.28); color: #fff; }
+
+    .hero {
+      background: linear-gradient(135deg, #0b1120 0%, #172033 65%, #1e293b 100%);
+      color: #fff; padding: 64px 0 58px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(217,119,6,0.2); border: 1px solid rgba(245,158,11,0.5);
+      color: #fde68a; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; }
+    h1 span { color: var(--amber-hi); }
+    .hero p { color: #cbd5e1; font-size: 16px; margin-bottom: 24px; max-width: 560px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.14); }
+    .stat { background: rgba(255,255,255,0.06); border-radius: 10px; padding: 12px; }
+    .stat strong { display: block; font-size: 16px; color: var(--amber-hi); }
+    .stat span { font-size: 12px; color: #cbd5e1; }
+
+    .form-card { background: #fff; color: var(--ink); border-radius: 18px; padding: 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
+    .form-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 4px; }
+    .form-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid #d1d5db; border-radius: 9px; padding: 10px 12px; font: inherit; font-size: 14px;
+    }
+    .ok-msg {
+      display: none; margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; font-size: 13px;
+    }
+
+    section { padding: 60px 0; }
+    .sec-head { margin-bottom: 30px; }
+    .kicker { color: var(--amber); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; margin: 4px 0 8px; }
+    .sec-head p { color: var(--muted); max-width: 640px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .card h3 { font-size: 17px; font-weight: 800; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    .owner-band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .owner-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center; }
+    .hours-table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 10px; }
+    .hours-table td { padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+    .hours-table td:last-child { text-align: right; color: #fde68a; font-weight: 600; }
+
+    footer { background: var(--steel); color: #9ca3af; padding: 32px 0; font-size: 13px; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--steel); border-top: 1px solid rgba(255,255,255,0.12); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .owner-grid, .stats { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">Redesign Concept Prepared for Dig Deep Plumbing &amp; Service Co. (Master Plumber &amp; Certified Welder)</div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="mark">DD</span>
+        <span>Dig Deep Plumbing &amp; Service Co.</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#eric">Meet Eric</a>
+        <a href="#quote">Free Quote</a>
+      </nav>
+      <a href="tel:7064891011" class="btn btn-amber">Call 706-489-1011</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">27+ Years Hands-On Experience · Licensed Master Plumber &amp; Certified Welder</div>
+          <h1>Residential, Commercial Plumbing &amp; <span>Custom Pipe Welding</span> Done Right.</h1>
+          <p>
+            From underground slab and crawl space repairs to hydro jetting, gas lines, and industrial pipe fabrication — Eric brings 27+ years of master-level craftsmanship to every job.
+          </p>
+          <div class="hero-btns">
+            <a href="tel:7064891011" class="btn btn-amber">Call Now: 706-489-1011</a>
+            <a href="#services" class="btn btn-outline">Explore Capabilities</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>27+ Years</strong><span>Master-level experience</span></div>
+            <div class="stat"><strong>Master Plumber</strong><span>Residential &amp; commercial</span></div>
+            <div class="stat"><strong>Certified Welder</strong><span>Custom pipe fabrication</span></div>
+          </div>
+        </div>
+
+        <div class="form-card" id="quote">
+          <h2>Get a Free Quote Today</h2>
+          <p>Tell Eric about your plumbing, sewer, gas line, or welding project.</p>
+          <form id="ddForm">
+            <div class="field">
+              <label for="dSvc">Service Needed</label>
+              <select id="dSvc">
+                <option>Underground Slab / Crawl Space Repair</option>
+                <option>Hydro Jetting &amp; Sewer Line Repair</option>
+                <option>Aging / Damaged Pipe Replacement</option>
+                <option>Gas Line Service (Stove / Water Heater / Outdoor)</option>
+                <option>Custom Welding &amp; Pipe Fabrication</option>
+                <option>Leak, Burst Pipe or Drain Repair</option>
+              </select>
+            </div>
+            <div class="field"><label for="dName">Your Name</label><input id="dName" type="text" placeholder="Full name" required /></div>
+            <div class="field"><label for="dPhone">Phone Number</label><input id="dPhone" type="tel" placeholder="(706) 555-0192" required /></div>
+            <div class="field"><label for="dDesc">Project Details</label><textarea id="dDesc" rows="2" placeholder="Describe the issue or welding/plumbing scope..."></textarea></div>
+            <button type="submit" class="btn btn-amber" style="width:100%;">Request Free Quote</button>
+            <div class="ok-msg" id="ddStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Heavy-Duty Trade Capabilities</div>
+          <h2>Built for Tough Underground, Mechanical &amp; Fabrication Work</h2>
+          <p>Whether it's a home leak or an industrial fabrication run, we focus on durable, first-time-right repairs.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h3>Underground Slab &amp; Crawl Space</h3><p>Accurate diagnostics and structural underground piping repairs beneath slabs and in tight crawl spaces.</p></div>
+          <div class="card"><h3>Pipe Diagnostics &amp; Replacement</h3><p>Diagnosing and replacing aging or corroded supply and drain lines to restore water flow and prevent damage.</p></div>
+          <div class="card"><h3>Hydro Jetting &amp; Sewer Repairs</h3><p>High-pressure drain clearing, hydro jetting, and full sewer line repair to keep systems moving cleanly.</p></div>
+          <div class="card"><h3>Safe Gas Line Services</h3><p>Licensed gas piping for stoves, fireplaces, water heaters, and outdoor appliances — pressure tested for safety.</p></div>
+          <div class="card"><h3>Custom Welding &amp; Fabrication</h3><p>Certified welding and pipe fabrication for mechanical plumbing, commercial construction, and industrial sites.</p></div>
+          <div class="card"><h3>Fast Leak &amp; Burst Pipe Repairs</h3><p>Dependable troubleshooting for burst lines, stubborn clogs, and everyday residential or commercial plumbing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="owner-band" id="eric">
+      <div class="container owner-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:14px;">
+            <div class="kicker">Meet The Founder</div>
+            <h2>Eric — The Master Plumber &amp; Welder Behind Dig Deep</h2>
+          </div>
+          <p style="color:var(--muted);margin-bottom:14px;">
+            With over 27 years of hands-on field experience, Eric founded Dig Deep Plumbing &amp; Service Co. on one simple rule: do the job right the first time with honest workmanship that lasts.
+          </p>
+          <p style="color:var(--muted);font-size:13.5px;">
+            <strong>Upgrade Note:</strong> Clean, fast, custom <code>.com</code> ready — zero GoDaddy branding and no broken <code>filler@godaddy.com</code> login text.
+          </p>
+        </div>
+        <div style="background:var(--steel);color:#fff;border-radius:16px;padding:24px;">
+          <h3 style="font-size:18px;margin-bottom:8px;">Hours &amp; Direct Line</h3>
+          <p style="font-size:14px;margin-bottom:4px;"><strong>Call:</strong> <a href="tel:7064891011" style="color:var(--amber-hi);font-weight:700;">706-489-1011</a></p>
+          <p style="font-size:14px;margin-bottom:12px;"><strong>Email:</strong> <a href="mailto:digdeepplumbingserviceco@gmail.com" style="color:var(--amber-hi);">digdeepplumbingserviceco@gmail.com</a></p>
+          <table class="hours-table">
+            <tr><td>Mon – Fri</td><td>8:00 AM – 5:00 PM</td></tr>
+            <tr><td>Saturday</td><td>By Appointment</td></tr>
+            <tr><td>Sunday</td><td>By Appointment</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>© 2026 Dig Deep Plumbing &amp; Service Co. · 706-489-1011</div>
+      <div>Redesign Preview Concept · Zero GoDaddy Branding</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:7064891011" style="background:var(--amber);color:#fff;">Call 706-489-1011</a>
+    <a href="#quote" style="background:#fff;color:var(--steel);">Free Quote</a>
+  </div>
+
+  <script>
+    document.getElementById('ddForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const svc = document.getElementById('dSvc').value;
+      const name = document.getElementById('dName').value.trim();
+      const phone = document.getElementById('dPhone').value.trim();
+      const desc = document.getElementById('dDesc').value.trim();
+      const body = encodeURIComponent(`Hi Eric,\n\nService: ${svc}\nName: ${name}\nPhone: ${phone}\nDetails: ${desc || 'N/A'}`);
+      const el = document.getElementById('ddStatus');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>Quote request ready!</strong> On your live .com site this forwards directly to <code>digdeepplumbingserviceco@gmail.com</code>. <a href="mailto:digdeepplumbingserviceco@gmail.com?subject=${encodeURIComponent('Quote Request: ' + svc)}&body=${body}" style="text-decoration:underline;font-weight:700;">Test send via email →</a>`;
+    });
+  </script>
+</body>
+</html>

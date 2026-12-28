@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowology Plumbing | 24-Hour Residential &amp; Commercial Plumber — Vista, San Diego &amp; OC</title>
+  <meta name="description" content="24-hour emergency plumbing, repiping, tankless water heaters, drain repair & property management service across San Diego, North County, Orange & Riverside Counties. Transparent $149 service call." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --slate: #0f293d;
+      --slate-2: #173b56;
+      --copper: #c86432;
+      --copper-hi: #df7744;
+      --cream: #fafaf8;
+      --white: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e5e7eb;
+      --ok: #0f766e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .preview-ribbon {
+      background: var(--slate);
+      color: #fdba74;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--slate); }
+    .logo-mark {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--slate), var(--copper));
+      color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 15px;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--slate); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-copper { background: var(--copper); color: #fff; }
+    .btn-copper:hover { background: var(--copper-hi); }
+    .btn-slate { background: var(--slate); color: #fff; }
+    .btn-outline { background: transparent; border-color: rgba(255,255,255,0.3); color: #fff; }
+
+    .hero {
+      background: linear-gradient(135deg, #0d2335 0%, #153650 60%, #1d4969 100%);
+      color: #fff;
+      padding: 64px 0 58px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(200, 100, 50, 0.22); border: 1px solid rgba(223, 119, 68, 0.5);
+      color: #fed7aa; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; }
+    .hero-sub { color: #cbd5e1; font-size: 16px; margin-bottom: 24px; max-width: 560px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+
+    .fee-box {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+    .fee-price {
+      background: var(--copper); color: #fff; font-weight: 800; font-size: 22px;
+      padding: 10px 14px; border-radius: 10px; text-align: center; line-height: 1.1;
+    }
+    .fee-price small { display: block; font-size: 10px; font-weight: 600; text-transform: uppercase; opacity: 0.9; }
+    .fee-box strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .fee-box span { font-size: 12.5px; color: #cbd5e1; }
+
+    .form-card {
+      background: var(--white);
+      color: var(--ink);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    }
+    .form-card h2 { font-size: 20px; font-weight: 800; color: var(--slate); margin-bottom: 4px; }
+    .form-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .urg-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+    .urg-tab {
+      padding: 9px; border-radius: 9px; border: 1px solid var(--border);
+      background: #f8fafc; font-size: 13px; font-weight: 700; color: var(--muted); cursor: pointer;
+    }
+    .urg-tab.active { background: #fff7ed; border-color: var(--copper); color: #9a3412; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: var(--slate); margin-bottom: 4px; }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid #cbd5e1; border-radius: 9px; padding: 10px 12px;
+      font: inherit; font-size: 14px;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--copper); }
+    .ok-msg {
+      display: none; margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: #f0fdfa; border: 1px solid #5eead4; color: #115e59; font-size: 13px;
+    }
+
+    section { padding: 62px 0; }
+    .sec-head { margin-bottom: 32px; }
+    .kicker { color: var(--copper); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); color: var(--slate); font-weight: 800; margin: 4px 0 8px; }
+    .sec-head p { color: var(--muted); max-width: 640px; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .svc-card {
+      background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
+    }
+    .svc-card h3 { font-size: 16px; font-weight: 800; color: var(--slate); margin-bottom: 8px; }
+    .svc-card p { font-size: 13.5px; color: var(--muted); }
+
+    .guarantee-strip {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .g-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .g-item { padding: 20px; border-radius: 14px; background: var(--cream); border: 1px solid var(--border); }
+    .g-item strong { display: block; font-size: 17px; color: var(--slate); margin-bottom: 6px; }
+    .g-item p { font-size: 13.5px; color: var(--muted); }
+
+    .counties { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .county {
+      background: var(--white); border: 1px solid var(--border); color: var(--slate);
+      font-weight: 700; font-size: 13px; padding: 8px 14px; border-radius: 999px;
+    }
+
+    footer { background: var(--slate); color: #94a3b8; padding: 34px 0; font-size: 13px; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--slate); border-top: 1px solid rgba(255,255,255,0.14);
+      padding: 10px 14px; gap: 10px;
+    }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 14px; }
+
+    @media (max-width: 920px) {
+      .hero-grid, .grid-4, .g-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">Redesign Concept Prepared for Flowology Plumbing (Vista, CA)</div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="logo-mark">FP</span>
+        <span>Flowology Plumbing</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Specialties</a>
+        <a href="#guarantees">Pricing &amp; Warranty</a>
+        <a href="#coverage">Service Areas</a>
+        <a href="#dispatch">Dispatch</a>
+      </nav>
+      <a href="tel:9514129279" class="btn btn-copper">24/7 Call: 951-412-9279</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">24-Hour Emergency Service · Residential, Commercial &amp; Property Management</div>
+          <h1>Honest Southern California Plumbing — Done Right the First Time.</h1>
+          <p class="hero-sub">
+            From whole-home repipes and tankless water heaters to urgent drain repairs across San Diego, Orange, and Riverside Counties — with clear upfront consultation and permits handled end to end.
+          </p>
+          <div class="hero-btns">
+            <a href="tel:9514129279" class="btn btn-copper">Call Now: 951-412-9279</a>
+            <a href="#services" class="btn btn-outline">See Our Specialties</a>
+          </div>
+          <div class="fee-box">
+            <div class="fee-price">$149<small>Service Call</small></div>
+            <div>
+              <strong>Transparent Service Call Policy</strong>
+              <span>Covers up to 1 full hour of on-site repair &amp; diagnostics — and is credited toward approved work beyond the first hour.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" id="dispatch">
+          <h2>Schedule Service or Free Consultation</h2>
+          <p>On call for homeowners, tenants, commercial buildings &amp; property managers.</p>
+          <div class="urg-tabs" id="urgTabs">
+            <button type="button" class="urg-tab active" data-type="24/7 Urgent Dispatch">24/7 Urgent Issue</button>
+            <button type="button" class="urg-tab" data-type="Free Project Quote">Free Project Quote</button>
+          </div>
+          <form id="flowForm">
+            <div class="field">
+              <label for="fSvc">Plumbing Need</label>
+              <select id="fSvc">
+                <option>Drain Cleaning / Pipe Repair</option>
+                <option>Tankless Water Heater Install / Repair</option>
+                <option>Whole-Home Repipe</option>
+                <option>New Construction / Rough-Ins</option>
+                <option>Property Management / Commercial Dispatch</option>
+                <option>Emergency Leak / Burst Pipe</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fName">Your Name / Property Group</label>
+              <input id="fName" type="text" placeholder="Name or company" required />
+            </div>
+            <div class="field">
+              <label for="fPhone">Phone Number</label>
+              <input id="fPhone" type="tel" placeholder="(951) 555-0142" required />
+            </div>
+            <div class="field">
+              <label for="fCity">City &amp; Brief Description</label>
+              <textarea id="fCity" rows="2" placeholder="e.g. Vista — tankless water heater error code, need estimate"></textarea>
+            </div>
+            <button type="submit" class="btn btn-copper" style="width:100%;">Request Dispatch / Estimate</button>
+            <div class="ok-msg" id="flowStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Core Specialties</div>
+          <h2>Built for Residential Homes &amp; Commercial Properties</h2>
+          <p>We provide a free consultation outlining all available options so you choose the exact scope that fits your property and budget.</p>
+        </div>
+        <div class="grid-4">
+          <div class="svc-card">
+            <h3>Repiping &amp; Rough-Ins</h3>
+            <p>Full copper and PEX repipes, remodel rough-ins, and pressure upgrades executed cleanly with permits and inspections handled.</p>
+          </div>
+          <div class="svc-card">
+            <h3>Tankless Water Heaters</h3>
+            <p>High-efficiency tankless water heater installation, descaling maintenance, and fast troubleshooting for endless hot water.</p>
+          </div>
+          <div class="svc-card">
+            <h3>Drain Pipe Repair &amp; Flushing</h3>
+            <p>Stubborn clogs, drain line repairs, preventative flushing, and recurring commercial maintenance programs.</p>
+          </div>
+          <div class="svc-card">
+            <h3>Property Management On-Call</h3>
+            <p>Dedicated 24-hour dispatch and clear communication for property management groups, owners, tenants, and commercial buildings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guarantee-strip" id="guarantees">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Zero Surprises</div>
+          <h2>Why SoCal Property Owners Stick With Flowology</h2>
+        </div>
+        <div class="g-grid">
+          <div class="g-item">
+            <strong>30-Day Service &amp; 1-Year Parts Warranty</strong>
+            <p>We stand 100% behind our parts and workmanship so you get long-term peace of mind on every repair.</p>
+          </div>
+          <div class="g-item">
+            <strong>Permits &amp; Inspections Handled</strong>
+            <p>Any municipal permits or inspections required to complete your project are covered and managed seamlessly.</p>
+          </div>
+          <div class="g-item">
+            <strong>Constant Communication</strong>
+            <p>From the first call to final walkthrough, you know arrival times, scope options, and exact costs before work proceeds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="coverage">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Based in Vista, CA</div>
+          <h2>Serving Southern California Counties</h2>
+          <p>Dispatched from 2588 Progress Street, Vista, CA 92081 — serving homeowners and commercial buildings across:</p>
+          <div class="counties">
+            <span class="county">San Diego County</span>
+            <span class="county">North San Diego County</span>
+            <span class="county">Orange County</span>
+            <span class="county">Riverside County</span>
+            <span class="county">Select San Bernardino &amp; LA Areas</span>
+          </div>
+        </div>
+        <div style="background:var(--white);border:1px dashed var(--copper);border-radius:14px;padding:20px;font-size:13.5px;color:var(--muted);">
+          <strong style="color:var(--slate);display:block;margin-bottom:4px;">Ready to Sync Your Live Reviews &amp; Custom .com Domain</strong>
+          Your current 2023 GoDaddy subdomain leaves the Reviews section empty — when we move this onto your own <code>.com</code>, we'll embed your real Google reviews and wire the dispatch form directly to <code>flowologyplumbing@gmail.com</code>.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>© 2026 Flowology Plumbing · 2588 Progress St, Vista, CA 92081 · 951-412-9279</div>
+      <div>Redesign Preview Concept · Zero GoDaddy Branding</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:9514129279" style="background:var(--copper);color:#fff;">Call 951-412-9279</a>
+    <a href="#dispatch" style="background:#fff;color:var(--slate);">Book Service</a>
+  </div>
+
+  <script>
+    let reqType = '24/7 Urgent Dispatch';
+    document.querySelectorAll('#urgTabs .urg-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('#urgTabs .urg-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        reqType = tab.dataset.type;
+      });
+    });
+    document.getElementById('flowForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const svc = document.getElementById('fSvc').value;
+      const name = document.getElementById('fName').value.trim();
+      const phone = document.getElementById('fPhone').value.trim();
+      const city = document.getElementById('fCity').value.trim();
+      const body = encodeURIComponent(`Request Type: ${reqType}\nService: ${svc}\nName: ${name}\nPhone: ${phone}\nDetails: ${city || 'N/A'}`);
+      const el = document.getElementById('flowStatus');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>${reqType} staged!</strong> On your live .com site this forwards immediately to <code>flowologyplumbing@gmail.com</code>. <a href="mailto:flowologyplumbing@gmail.com?subject=${encodeURIComponent(reqType + ': ' + svc)}&body=${body}" style="text-decoration:underline;font-weight:700;">Test send via email →</a>`;
+    });
+  </script>
+</body>
+</html>

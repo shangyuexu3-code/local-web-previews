@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gav's Plumbing | 24/7 Emergency &amp; Residential Plumber — Chesterfield &amp; Surrounding Areas</title>
+  <meta name="description" content="Local independent, fully insured 24/7 plumber in Chesterfield, Dronfield, Clay Cross, Bolsover & Staveley. Clear £75 emergency callout and free no-obligation quotes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --blue: #0f3460;
+      --blue-2: #164882;
+      --red: #dc2626;
+      --red-hi: #ef4444;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.6; padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .preview-ribbon {
+      background: #0f172a; color: #93c5fd; font-size: 12px; font-weight: 700;
+      text-align: center; padding: 8px 16px;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .emer-bar {
+      background: var(--red); color: #fff; font-size: 13px; font-weight: 700; padding: 8px 0;
+    }
+    .emer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 40; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--blue); }
+    .mark {
+      width: 38px; height: 38px; border-radius: 10px; background: var(--blue); color: #fff;
+      display: grid; place-items: center; font-weight: 800; font-size: 15px;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-red:hover { background: var(--red-hi); }
+    .btn-blue { background: var(--blue); color: #fff; }
+    .btn-white { background: #fff; color: var(--blue); }
+
+    .hero {
+      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%);
+      color: #fff; padding: 60px 0 56px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28);
+      color: #e0f2fe; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; }
+    .hero p { color: #dbeafe; font-size: 16px; margin-bottom: 24px; max-width: 550px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .callout-card {
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 14px; padding: 14px 18px; display: flex; gap: 16px; align-items: center;
+    }
+    .callout-price {
+      background: var(--red); color: #fff; font-weight: 800; font-size: 24px;
+      padding: 8px 14px; border-radius: 10px; line-height: 1.1; text-align: center;
+    }
+    .callout-price small { display: block; font-size: 10px; text-transform: uppercase; font-weight: 600; }
+
+    .form-card { background: #fff; color: var(--ink); border-radius: 18px; padding: 24px; box-shadow: 0 22px 54px rgba(0,0,0,0.26); }
+    .form-card h2 { font-size: 20px; font-weight: 800; color: var(--blue); margin-bottom: 4px; }
+    .form-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; color: var(--blue); }
+    .field input, .field select, .field textarea {
+      width: 100%; border: 1px solid #cbd5e1; border-radius: 9px; padding: 10px 12px; font: inherit; font-size: 14px;
+    }
+    .ok-msg {
+      display: none; margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; font-size: 13px;
+    }
+
+    section { padding: 60px 0; }
+    .sec-head { margin-bottom: 30px; }
+    .kicker { color: var(--red); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); color: var(--blue); font-weight: 800; margin: 4px 0 8px; }
+    .sec-head p { color: var(--muted); max-width: 620px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .card h3 { font-size: 17px; font-weight: 800; color: var(--blue); margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+
+    .area-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .area-tag {
+      background: #fff; border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px;
+      font-weight: 700; font-size: 13px; color: var(--blue);
+    }
+
+    footer { background: var(--blue); color: #bfdbfe; padding: 32px 0; font-size: 13px; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: var(--blue); padding: 10px 14px; gap: 10px;
+    }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">Redesign Concept Prepared for Gav's Plumbing (Chesterfield, UK)</div>
+  <div class="emer-bar">
+    <div class="container emer-inner">
+      <span>24/7 Emergency Plumbing Callouts Across Chesterfield · Fully Insured</span>
+      <span>£75 Clear Emergency Callout · No Hidden Extras</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand"><span class="mark">GP</span><span>Gav's Plumbing</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#areas">Areas Covered</a>
+        <a href="#quote">Free Quote</a>
+      </nav>
+      <a href="#quote" class="btn btn-red">Request Fast Callout</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">Local Independent Plumber · Fully Insured · 7 Days a Week</div>
+          <h1>24/7 Emergency &amp; Same-Day Plumbing in Chesterfield.</h1>
+          <p>
+            Burst pipe, overflowing toilet, loss of water, or a stubborn leak? No job is too small — Gav's Plumbing gives honest advice, realistic arrival times, and upfront pricing before any work starts.
+          </p>
+          <div class="hero-btns">
+            <a href="#quote" class="btn btn-red">Get a Free No-Obligation Quote</a>
+            <a href="mailto:gavsplumbing99@gmail.com" class="btn btn-white">Email Gav Directly</a>
+          </div>
+          <div class="callout-card">
+            <div class="callout-price">£75<small>Emergency</small></div>
+            <div style="font-size:13px;">
+              <strong style="display:block;font-size:14px;">Honest Upfront Callout Rate</strong>
+              All additional labour and materials are clearly agreed with you before we proceed.
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" id="quote">
+          <h2>Request a Callout or Free Quote</h2>
+          <p>Same-day callouts whenever possible · Non-emergency replies within 24 hours.</p>
+          <form id="gavForm">
+            <div class="field">
+              <label for="gUrg">Job Type</label>
+              <select id="gUrg">
+                <option>24/7 Emergency (Leak / Burst Pipe / No Water)</option>
+                <option>Overflowing Toilet or Blocked Drain</option>
+                <option>Tap, Pipe or Bathroom Repair</option>
+                <option>General Plumbing Quote (Free)</option>
+              </select>
+            </div>
+            <div class="field"><label for="gName">Your Name</label><input id="gName" type="text" placeholder="Full name" required /></div>
+            <div class="field"><label for="gPhone">Phone / WhatsApp</label><input id="gPhone" type="tel" placeholder="07XXX XXXXXX" required /></div>
+            <div class="field"><label for="gLoc">Postcode / Town &amp; Issue</label><textarea id="gLoc" rows="2" placeholder="e.g. Dronfield S18 — kitchen sink trap leaking"></textarea></div>
+            <button type="submit" class="btn btn-blue" style="width:100%;">Send Quote Request</button>
+            <div class="ok-msg" id="gavStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">What We Fix</div>
+          <h2>Fast, Dependable Residential Plumbing</h2>
+          <p>Standard hours 08:00–18:00 Monday to Sunday, plus 24/7 emergency callout cover whenever urgent issues strike.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h3>24/7 Emergency Callouts</h3><p>Rapid response for burst pipes, active leaks, overflowing toilets, and sudden loss of water across Chesterfield.</p></div>
+          <div class="card"><h3>Same-Day General Repairs</h3><p>Dripping taps, faulty cisterns, blocked drains, and everyday household plumbing repairs — no job too small.</p></div>
+          <div class="card"><h3>Clear Communication</h3><p>Realistic arrival times, plain-English explanations, and full insurance cover for complete peace of mind.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="areas" style="background:#fff;border-top:1px solid var(--line);">
+      <div class="container">
+        <div class="sec-head" style="margin-bottom:14px;">
+          <div class="kicker">Local Coverage</div>
+          <h2>Serving Chesterfield &amp; Surrounding Towns</h2>
+          <p>Based locally in Chesterfield for quick response times and flexible scheduling across:</p>
+          <div class="area-tags">
+            <span class="area-tag">Chesterfield</span>
+            <span class="area-tag">Dronfield</span>
+            <span class="area-tag">Clay Cross</span>
+            <span class="area-tag">Bolsover</span>
+            <span class="area-tag">Staveley</span>
+            <span class="area-tag">Nearby Derbyshire Areas</span>
+          </div>
+        </div>
+        <p style="margin-top:20px;font-size:13.5px;color:var(--muted);">
+          <strong>Launch Note:</strong> On your live <code>.co.uk</code> domain we'll add your click-to-call mobile number, WhatsApp button, real job photos, and Google reviews — removing all GoDaddy branding.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>© 2026 Gav's Plumbing · Chesterfield, UK · gavsplumbing99@gmail.com</div>
+      <div>Redesign Preview Concept · Ready for Custom .co.uk</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="#quote" style="background:var(--red);color:#fff;">24/7 Callout / Quote</a>
+    <a href="mailto:gavsplumbing99@gmail.com" style="background:#fff;color:var(--blue);">Email Gav</a>
+  </div>
+
+  <script>
+    document.getElementById('gavForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const urg = document.getElementById('gUrg').value;
+      const name = document.getElementById('gName').value.trim();
+      const phone = document.getElementById('gPhone').value.trim();
+      const loc = document.getElementById('gLoc').value.trim();
+      const body = encodeURIComponent(`Hi Gav,\n\nJob: ${urg}\nName: ${name}\nPhone/WhatsApp: ${phone}\nLocation & Details: ${loc || 'N/A'}`);
+      const el = document.getElementById('gavStatus');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>Request staged!</strong> On your live .co.uk site this emails straight to <code>gavsplumbing99@gmail.com</code>. <a href="mailto:gavsplumbing99@gmail.com?subject=${encodeURIComponent('Plumbing Request: ' + urg)}&body=${body}" style="text-decoration:underline;font-weight:700;">Test send email →</a>`;
+    });
+  </script>
+</body>
+</html>

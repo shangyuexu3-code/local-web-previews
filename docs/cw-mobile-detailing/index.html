@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CW Mobile Auto Detailing | Family-Owned Interior Car Detailing — Sheridan, MI</title>
+  <meta name="description" content="Mobile interior auto detailing at your doorstep in Sheridan, MI. Complete $200 interior detail package with water extraction, stain removal & deodorizing. Call (616) 460-3929." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --emerald: #0f4c3a;
+      --emerald-hi: #15654e;
+      --mint: #ecfdf5;
+      --ink: #18181b;
+      --muted: #52525b;
+      --bg: #fafafa;
+      --white: #ffffff;
+      --line: #e4e4e7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 76px;
+    }
+    a { color: inherit; text-decoration: none; }
+    .preview-ribbon {
+      background: #18181b;
+      color: #6ee7b7;
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; color: var(--emerald); }
+    .logo {
+      width: 38px; height: 38px; border-radius: 10px; background: var(--emerald); color: #fff;
+      display: grid; place-items: center; font-weight: 800; font-size: 15px;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--emerald); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer; transition: 0.15s ease;
+    }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-emerald:hover { background: var(--emerald-hi); }
+    .btn-outline { background: var(--white); border-color: var(--line); color: var(--ink); }
+
+    .hero {
+      padding: 60px 0 54px;
+      background: linear-gradient(180deg, #f0fdf4 0%, var(--bg) 100%);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.12fr 0.88fr; gap: 36px; align-items: center; }
+    .tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--mint); border: 1px solid #a7f3d0; color: var(--emerald);
+      font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(32px, 4.6vw, 48px); line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; color: #09090b; }
+    h1 span { color: var(--emerald); }
+    .hero-sub { font-size: 16px; color: var(--muted); margin-bottom: 24px; max-width: 550px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .price-pill {
+      display: inline-flex; align-items: center; gap: 14px;
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.04);
+    }
+    .price-pill strong { font-size: 26px; color: var(--emerald); font-weight: 800; line-height: 1; }
+    .price-pill span { font-size: 13px; color: var(--muted); display: block; }
+
+    .book-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(15, 76, 58, 0.08);
+    }
+    .book-card h2 { font-size: 20px; font-weight: 800; margin-bottom: 4px; }
+    .book-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px; }
+    .field input, .field textarea {
+      width: 100%; border: 1px solid #d4d4d8; border-radius: 9px; padding: 10px 12px;
+      font: inherit; font-size: 14px;
+    }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--emerald); }
+    .ok-msg {
+      display: none; margin-top: 12px; padding: 12px; border-radius: 10px;
+      background: var(--mint); border: 1px solid #6ee7b7; color: #065f46; font-size: 13px;
+    }
+
+    section { padding: 60px 0; border-top: 1px solid var(--line); }
+    .sec-head { margin-bottom: 30px; }
+    .kicker { color: var(--emerald); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; margin: 4px 0 8px; }
+    .sec-head p { color: var(--muted); max-width: 620px; }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 26px;
+    }
+    .chk {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 14px; color: #27272a; padding: 8px 10px; border-radius: 10px;
+      background: #fafafa; border: 1px solid #f4f4f5;
+    }
+    .chk b { color: var(--emerald); }
+
+    .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .rev {
+      background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    }
+    .stars { color: #d97706; letter-spacing: 2px; font-size: 15px; margin-bottom: 8px; }
+    .rev p { font-size: 14px; color: #3f3f46; font-style: italic; }
+    .rev footer { border: none; padding: 0; background: none; font-weight: 800; font-size: 13px; color: var(--emerald); }
+
+    .contact-strip {
+      background: var(--emerald); color: #fff; border-radius: 20px; padding: 30px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;
+    }
+
+    footer.site-foot { border-top: 1px solid var(--line); padding: 32px 0; font-size: 13px; color: var(--muted); }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: #fff; border-top: 1px solid var(--line);
+      padding: 10px 14px; gap: 10px;
+    }
+    .mobile-bar a { flex: 1; text-align: center; padding: 12px; border-radius: 10px; font-weight: 800; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .check-grid, .reviews { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-ribbon">Redesign Concept Prepared for CW Mobile Auto Detailing (Sheridan, MI)</div>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <span class="logo">CW</span>
+        <span>CW Mobile Auto Detailing</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#checklist">What's Included</a>
+        <a href="#reviews">Real Reviews</a>
+        <a href="#schedule">Schedule</a>
+      </nav>
+      <a href="tel:6164603929" class="btn btn-emerald">Call (616) 460-3929</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" style="border-top:none;">
+      <div class="container hero-grid">
+        <div>
+          <div class="tag">Family-Founded · Mobile Doorstep Service in Sheridan, MI</div>
+          <h1>A Brand-New Car Feel — <span>Right in Your Driveway.</span></h1>
+          <p class="hero-sub">
+            We bring professional, personal interior detailing directly to your doorstep. From stubborn ceiling stains and shedding pet hair to sticky consoles — payment is due only at the end of service (cash or card accepted).
+          </p>
+          <div class="hero-btns">
+            <a href="tel:6164603929" class="btn btn-emerald">Schedule by Phone: (616) 460-3929</a>
+            <a href="#checklist" class="btn btn-outline">See Full 16-Point Checklist</a>
+          </div>
+          <div class="price-pill">
+            <strong>$200</strong>
+            <div>
+              <span style="color:var(--ink);font-weight:700;">Complete Car Interior Detail</span>
+              <span>Pay only when done · Cash or Card accepted</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="book-card" id="schedule">
+          <h2>Schedule Your Interior Detail</h2>
+          <p>Tell Caleb what you drive and your preferred day in the Sheridan area.</p>
+          <form id="cwForm">
+            <div class="field">
+              <label for="cName">Your Name</label>
+              <input id="cName" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="cPhone">Phone Number</label>
+              <input id="cPhone" type="tel" placeholder="(616) 555-0190" required />
+            </div>
+            <div class="field">
+              <label for="cDetails">Vehicle &amp; Special Focus (Pet hair, stains, etc.)</label>
+              <textarea id="cDetails" rows="3" placeholder="e.g. 2020 Honda CR-V in Sheridan, dog hair in trunk &amp; coffee stain on passenger seat"></textarea>
+            </div>
+            <button type="submit" class="btn btn-emerald" style="width:100%;">Request Appointment</button>
+            <div class="ok-msg" id="cwStatus"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Every Inch Covered · $200 Flat Package</div>
+          <h2>16-Point Car Interior Detail Checklist</h2>
+          <p>No vague promises — here is every exact surface and crevice cleaned during your mobile appointment.</p>
+        </div>
+        <div class="check-grid">
+          <div class="chk"><b>✓</b> All carpets &amp; upholstery thoroughly cleaned</div>
+          <div class="chk"><b>✓</b> Water extraction &amp; shampooing on carpets, mats &amp; upholstery</div>
+          <div class="chk"><b>✓</b> Full vehicle blown out &amp; deep vacuumed</div>
+          <div class="chk"><b>✓</b> Targeted stain removal as needed</div>
+          <div class="chk"><b>✓</b> All surfaces, cracks &amp; crevices detailed</div>
+          <div class="chk"><b>✓</b> Windows, mirrors &amp; sunroofs streak-free</div>
+          <div class="chk"><b>✓</b> Cup holders, consoles &amp; compartments</div>
+          <div class="chk"><b>✓</b> Glovebox &amp; all storage pockets</div>
+          <div class="chk"><b>✓</b> Gauges, knobs, switches, dials &amp; vents</div>
+          <div class="chk"><b>✓</b> Steering wheel, dash &amp; navigation screens</div>
+          <div class="chk"><b>✓</b> Doors, panels &amp; door handles</div>
+          <div class="chk"><b>✓</b> Deodorizing spray + silk-shine interior protectant coating</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">Real Customer Reviews</div>
+          <h2>What Sheridan Drivers Say About CW Detailing</h2>
+        </div>
+        <div class="reviews">
+          <article class="rev">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p>"I was amazed when Caleb could remove stain out of my ceiling. Also my shedding hair that was everywhere has completely disappeared! Feels like a brand new car. I highly recommend CW detailing."</p>
+            </div>
+            <footer>— Naomi · Verified Customer</footer>
+          </article>
+          <article class="rev">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p>"Great attention to detail. A new car look accompanied by a new car smell. Fantastic Job!!"</p>
+            </div>
+            <footer>— Paul · Verified Customer</footer>
+          </article>
+          <article class="rev">
+            <div>
+              <div class="stars">★★★★★</div>
+              <p>"Appreciated the careful attention to detail. Sticky and stained areas are now like new again! Thank-you CW Detailing!"</p>
+            </div>
+            <footer>— Local Sheridan Customer</footer>
+          </article>
+        </div>
+
+        <div class="contact-strip" style="margin-top:36px;">
+          <div>
+            <h3 style="font-size:22px;font-weight:800;margin-bottom:4px;">Ready to Refresh Your Interior?</h3>
+            <p style="opacity:0.9;font-size:14px;">Serving Sheridan, MI · Email: cwmobileautodetailing@gmail.com · Facebook: @ CW Mobile Auto Detailing</p>
+          </div>
+          <a href="tel:6164603929" class="btn" style="background:#fff;color:var(--emerald);">Call (616) 460-3929</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container foot">
+      <div>© 2026 CW Mobile Auto Detailing · Sheridan, MI · (616) 460-3929</div>
+      <div>Redesign Preview Concept · Zero Wix/LegalZoom Branding · Ready for Custom .com</div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:6164603929" style="background:var(--emerald);color:#fff;">Call (616) 460-3929</a>
+    <a href="#schedule" style="background:#f4f4f5;color:var(--ink);">Book $200 Detail</a>
+  </div>
+
+  <script>
+    document.getElementById('cwForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('cName').value.trim();
+      const phone = document.getElementById('cPhone').value.trim();
+      const details = document.getElementById('cDetails').value.trim();
+      const body = encodeURIComponent(`Hi Caleb,\n\nI'd like to schedule the $200 Car Interior Detail.\nName: ${name}\nPhone: ${phone}\nVehicle/Notes: ${details || 'N/A'}`);
+      const el = document.getElementById('cwStatus');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>Booking request ready!</strong> On your live .com site this forwards directly to <code>cwmobileautodetailing@gmail.com</code>. <a href="mailto:cwmobileautodetailing@gmail.com?subject=${encodeURIComponent('Interior Detail Request — ' + name)}&body=${body}" style="text-decoration:underline;font-weight:700;">Test send via email →</a>`;
+    });
+  </script>
+</body>
+</html>
